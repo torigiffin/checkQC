@@ -193,7 +193,7 @@ class WebApp(object):
 @click.option("--log_config", help="Path to the checkQC logging configuration file (optional)", type=click.Path())
 @click.option('--debug', is_flag=True, default=False, help="Enable debug mode.")
 @click.option("--override_config", help="Path to a configuration file which can be called in \
-              the command line to overrride the configuration file used when starting the web service. (optional)", type=click.Path())
-def start(monitor_path, port=9999, config=None, log_config=None, debug=False):
+            the command line to overrride the configuration file used when starting the web service. (optional)", type=click.Path())
+def start(monitor_path, port=9999, config=None, log_config=None, debug=False, override_config=None):
     webapp = WebApp()
     webapp.start_web_app(monitor_path, port, config, log_config, debug)
